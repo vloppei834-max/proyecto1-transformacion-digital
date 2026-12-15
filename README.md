@@ -1,6 +1,6 @@
 # Proyecto 1: Diseño de la transformación digital de un sector usando IA
 
-- **Módulo:** Digitalización · 2.º DAW · IES Rafael Alberti
+- **Módulo:** Digitalización · 1.º DAW · IES Rafael Alberti
 - **Autores:** Víctor López Peinado, Javier Menacho Sánchez y Samuel Arias Sánchez
 - **Empresa estudiada (ficticia):** Conservas Almadraba del Sur, S.L. · Sector conservero (Barbate, Cádiz)
 
